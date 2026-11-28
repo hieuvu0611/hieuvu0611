@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hieu Vu — Full-Stack and Desktop Engineer">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="1" y="1" width="1198" height="298" rx="18" />
+    </clipPath>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" />
+    </pattern>
+    <radialGradient id="glow-indigo-dark" cx="18%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-emerald-dark" cx="85%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect x="0" y="0" width="1200" height="300" fill="#090D16" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#grid-dark)" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#glow-indigo-dark)" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#glow-emerald-dark)" />
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line-dark)" />
+
+    <!-- Left Column -->
+    <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+      <rect x="64" y="46" width="264" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+      <circle cx="82" cy="60" r="4" fill="#10B981" />
+      <text x="95" y="64" fill="#A7F3D0" font-size="11" font-weight="600" letter-spacing="1.1">BUILDING OPEN SOURCE · VIETNAM</text>
+
+      <text x="64" y="132" fill="#F8FAFC" font-size="48" font-weight="700" letter-spacing="-0.8">Hieu Vu</text>
+      <text x="64" y="164" fill="#818CF8" font-size="16" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">@hieuvu0611</text>
+
+      <text x="64" y="208" fill="#E2E8F0" font-size="18" font-weight="500">Full-Stack &amp; Desktop Engineer · Rust · TypeScript · Go</text>
+      <text x="64" y="238" fill="#94A3B8" font-size="14" font-weight="400">Crafting fast, developer-first tools — creator of EasyDatabase</text>
+    </g>
+
+    <!-- Right Column Flagship Card -->
+    <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+      <rect x="730" y="34" width="406" height="232" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+      <circle cx="754" cy="57" r="4.5" fill="#EF4444" fill-opacity="0.85" />
+      <circle cx="770" cy="57" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
+      <circle cx="786" cy="57" r="4.5" fill="#10B981" fill-opacity="0.85" />
+
+      <rect x="1034" y="46" width="78" height="22" rx="11" fill="#312E81" fill-opacity="0.6" stroke="#6366F1" stroke-opacity="0.5" stroke-width="1" />
+      <text x="1073" y="61" text-anchor="middle" fill="#C7D2FE" font-size="10.5" font-weight="700" letter-spacing="1">FLAGSHIP</text>
+
+      <line x1="730" y1="80" x2="1136" y2="80" stroke="#1E293B" stroke-width="1" />
+
+      <text x="754" y="114" fill="#F8FAFC" font-size="24" font-weight="700" letter-spacing="-0.3">EasyDatabase</text>
+      <text x="1112" y="112" text-anchor="end" fill="#38BDF8" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">easydatabase.app</text>
+      <text x="754" y="138" fill="#94A3B8" font-size="13.5">Cross-platform Desktop Database IDE</text>
+
+      <!-- Engine Pills -->
+      <rect x="754" y="158" width="88" height="28" rx="8" fill="#111827" stroke="#334155" stroke-width="1" />
+      <text x="798" y="176" text-anchor="middle" fill="#E2E8F0" font-size="12" font-weight="500">PostgreSQL</text>
+
+      <rect x="850" y="158" width="68" height="28" rx="8" fill="#111827" stroke="#334155" stroke-width="1" />
+      <text x="884" y="176" text-anchor="middle" fill="#E2E8F0" font-size="12" font-weight="500">MySQL</text>
+
+      <rect x="926" y="158" width="82" height="28" rx="8" fill="#111827" stroke="#334155" stroke-width="1" />
+      <text x="967" y="176" text-anchor="middle" fill="#E2E8F0" font-size="12" font-weight="500">MongoDB</text>
+
+      <rect x="1016" y="158" width="64" height="28" rx="8" fill="#111827" stroke="#334155" stroke-width="1" />
+      <text x="1048" y="176" text-anchor="middle" fill="#E2E8F0" font-size="12" font-weight="500">Redis</text>
+
+      <line x1="754" y1="208" x2="1112" y2="208" stroke="#1E293B" stroke-width="1" />
+      <text x="754" y="237" fill="#94A3B8" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Tauri · React · Rust · Local MCP</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
+</svg>
