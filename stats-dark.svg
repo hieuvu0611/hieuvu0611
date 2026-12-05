@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="GitHub Activity and Top Languages for hieuvu0611">
+  <defs>
+    <clipPath id="lang-bar-clip-dark">
+      <rect x="640" y="64" width="532" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+    <!-- Left Card: GitHub Activity -->
+    <rect x="1" y="1" width="586" height="218" rx="16" fill="#090D16" stroke="#1E293B" stroke-width="1.5" />
+    <text x="28" y="34" fill="#818CF8" font-size="12" font-weight="700" letter-spacing="1.2">GITHUB ACTIVITY</text>
+    <text x="560" y="34" text-anchor="end" fill="#64748B" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">@hieuvu0611</text>
+    <line x1="28" y1="48" x2="560" y2="48" stroke="#1E293B" stroke-width="1" />
+    
+      <text x="28" y="82" fill="#94A3B8" font-size="12" font-weight="500">Contributions (12m)</text>
+      <text x="28" y="112" fill="#F8FAFC" font-size="24" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">651</text>
+      <text x="214" y="82" fill="#94A3B8" font-size="12" font-weight="500">Commits (12m)</text>
+      <text x="214" y="112" fill="#F8FAFC" font-size="24" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">298</text>
+      <text x="400" y="82" fill="#94A3B8" font-size="12" font-weight="500">Pull Requests (12m)</text>
+      <text x="400" y="112" fill="#F8FAFC" font-size="24" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">198</text>
+      <text x="28" y="152" fill="#94A3B8" font-size="12" font-weight="500">Public Repos</text>
+      <text x="28" y="182" fill="#F8FAFC" font-size="24" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7</text>
+      <text x="214" y="152" fill="#94A3B8" font-size="12" font-weight="500">Total Stars</text>
+      <text x="214" y="182" fill="#F8FAFC" font-size="24" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3</text>
+      <text x="400" y="152" fill="#94A3B8" font-size="12" font-weight="500">Followers</text>
+      <text x="400" y="182" fill="#F8FAFC" font-size="24" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+
+    <!-- Right Card: Top Languages -->
+    <rect x="613" y="1" width="586" height="218" rx="16" fill="#090D16" stroke="#1E293B" stroke-width="1.5" />
+    <text x="640" y="34" fill="#818CF8" font-size="12" font-weight="700" letter-spacing="1.2">TOP LANGUAGES</text>
+    <text x="1172" y="34" text-anchor="end" fill="#64748B" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">public repos</text>
+    <line x1="640" y1="48" x2="1172" y2="48" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="640" y="64" width="532" height="10" rx="5" fill="#111827" />
+    <g clip-path="url(#lang-bar-clip-dark)">
+      <rect x="640.0" y="64" width="272.8" height="10" fill="#3178c6" /><rect x="912.8" y="64" width="139.5" height="10" fill="#00ADD8" /><rect x="1052.3" y="64" width="98.6" height="10" fill="#dea584" /><rect x="1150.9" y="64" width="5.1" height="10" fill="#663399" /><rect x="1156.0" y="64" width="4.7" height="10" fill="#89e051" /><rect x="1160.7" y="64" width="11.3" height="10" fill="#00B4AB" />
+    </g>
+    
+      <circle cx="645" cy="108" r="5" fill="#3178c6" />
+      <text x="658" y="112" fill="#F8FAFC" font-size="13.5" font-weight="600">TypeScript</text>
+      <text x="882" y="112" text-anchor="end" fill="#94A3B8" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">51.3%</text>
+      <circle cx="923" cy="108" r="5" fill="#00ADD8" />
+      <text x="936" y="112" fill="#F8FAFC" font-size="13.5" font-weight="600">Go</text>
+      <text x="1160" y="112" text-anchor="end" fill="#94A3B8" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">26.2%</text>
+      <circle cx="645" cy="142" r="5" fill="#dea584" />
+      <text x="658" y="146" fill="#F8FAFC" font-size="13.5" font-weight="600">Rust</text>
+      <text x="882" y="146" text-anchor="end" fill="#94A3B8" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">18.5%</text>
+      <circle cx="923" cy="142" r="5" fill="#663399" />
+      <text x="936" y="146" fill="#F8FAFC" font-size="13.5" font-weight="600">CSS</text>
+      <text x="1160" y="146" text-anchor="end" fill="#94A3B8" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1.0%</text>
+      <circle cx="645" cy="176" r="5" fill="#89e051" />
+      <text x="658" y="180" fill="#F8FAFC" font-size="13.5" font-weight="600">Shell</text>
+      <text x="882" y="180" text-anchor="end" fill="#94A3B8" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0.9%</text>
+      <circle cx="923" cy="176" r="5" fill="#00B4AB" />
+      <text x="936" y="180" fill="#F8FAFC" font-size="13.5" font-weight="600">Dart</text>
+      <text x="1160" y="180" text-anchor="end" fill="#94A3B8" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0.8%</text>
+    
+  </g>
+</svg>
